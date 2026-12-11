@@ -1,0 +1,595 @@
+    1  gh api -X DELETE repos/danielrigoni1/lab6/collaborators/kritimahajan93-collab
+    2  gh api repos/danielrigoni1/lab6/collaborators
+    3  gh issue create --title "create helloworld echo file" --body "echo hello pearse from lab6" --assignee "@me" --label "enhancement" --repo "danielrigoni1/lab6"
+    4  cd devops/lab6/
+    5  ls
+    6  git clone git@github.com:danielrigoni1/lab6 .
+    7  git branch
+    8  git add .
+    9  git commit -m "empty commit"
+   10  git push -u origin main
+   11  git switch -c Q12345
+   12  git branch
+   13  git status
+   14  git
+   15  git status
+   16  history
+   17  nano q1
+   18  nano q2
+   19  nano q3
+   20  nano q4
+   21  nano q5
+   22  git checkout main
+   23  git branch
+   24  git branch -r
+   25  git switch -c Q12345
+   26  git branch
+   27  git add .
+   28  git commit -m "commit from Q12345 branch"
+   29  git push -u origin Q12345
+   30  git branch
+   31  git switch -c main
+   32  git switch Q12345
+   33  gh pr create --base main
+   34  history
+   35  cd devops/week6
+   36  ls
+   37  git branch
+   38  nano q2
+   39  ls
+   40  gh pr create --base main
+   41  git add .
+   42  git commit -m "first"
+   43  git push -u origin Q12345
+   44  git pull origin Q12345 --rebase
+   45  ls
+   46  git pull origin Q12345 --rebase
+   47  git push -u origin Q12345
+   48  cd ..
+   49  rm -rf week6
+   50  clear
+   51  history
+   52  mkdir lab6
+   53  cd lab6/
+   54  ls
+   55  cd ..
+   56  rm -rf lab6/
+   57  òs
+   58  ls
+   59  mkdir week6
+   60  cd week6
+   61  gh repo create lab6 --public
+   62  gh api -X PUT repos/danielrigoni1/lab6/collaborators/kritimahajan93-collab -f permission=push
+   63  gh api repos/danielrigoni1/lab6/collaborators
+   64  gh api -X DELETE repos/danielrigoni1/lab6/collaborators/kritimahajan93-collab
+   65  gh issue create --title "create helloworld echo file" --body "echo hello pearse from lab6" --assignee "@me" --label "enhancement" --repo "danielrigoni1/lab6"
+   66  ls
+   67  cd lab6
+   68  git clone git@github:danielrigoni1/lab6.git .
+   69  git clone git@github.com:danielrigoni1/lab6.git .
+   70  ls
+   71  git switch -c Q12345
+   72  git branch
+   73  history
+   74  nano q1
+   75  nano q2
+   76  nano q3
+   77  nano q4
+   78  nano q5
+   79  git add .
+   80  git commit -m "Add script answers for q1 to q5"
+   81  git push -u origin Q12345
+   82  gh pr create --base main --title "Merge Q12345 branch with script answers" --body "This pull request adds the script answers for q1, q2, q3, q4, and q5."
+   83  git checkout -b main
+   84  git push -u origin main
+   85  git checkout -b Q12345
+   86  git switch Q12345
+   87  git status
+   88  git push -u origin Q12345
+   89  gh pr create --base main --title "Merge Q12345 branch with script answers" --body "This pull request adds the script answers for q1, q2, q3, q4, and q5."
+   90  git checkout main
+   91  git rm q1 q2 q3 q4 q5
+   92  git commit -m "Initial commit (empty main)"
+   93  git push origin main --force
+   94  git checkout Q12345
+   95  git push origin Q12345 --force
+   96  gh pr create --base main --title "Merge Q12345 branch with script answers" --body "This pull request adds the script answers for q1, q2, q3, q4, and q5."
+   97  git checkout Q12345
+   98  git stash
+   99  git checkout main
+  100  git rm -rf . 2>/dev/null || true
+  101  echo "# Lab 6" > README.md
+  102  git add README.md
+  103  git commit -m "Initial commit"
+  104  git push origin main --force
+  105  git checkout -b Q12345 main --force
+  106  git checkout Q12345
+  107  git reset --hard main
+  108  git stash pop
+  109  git add q1 q2 q3 q4 q5
+  110  ls
+  111  git branch
+  112  git pull origin Q12345
+  113  LS
+  114  ls
+  115  git branch
+  116  git pull origin Q12345
+  117  ls
+  118  git stash list
+  119  git log --oneline -n 5
+  120  git reset --hard origin/Q12345
+  121  ls
+  122  gh pr create --base main --title "Merge Q12345 branch with script answers" --body "This pull request adds the script answers for q1, q2, q3, q4, and q5."
+  123  cp q1 q2 q3 q4 q5 ../tmp
+  124  cp q1 q2 q3 q4 q5 ../tmp/
+  125  mkdir ../tmp/
+  126  cp q1 q2 q3 q4 q5 ../tmp/
+  127  git checkout main
+  128  git rm -f q1 q2 q3 q4 q5 2>/dev/null || true
+  129  git commit -m "Clean main base" 2>/dev/null || true
+  130  git push origin main --force
+  131  git checkout -B Q12345 main
+  132  cp ../tmp/q* .
+  133  ls
+  134  git commit -m "Add script answers for q1 to q5"
+  135  git add q*
+  136  git commit -m "Add script answers for q1 to q5"
+  137  git push origin Q12345 --force
+  138  gh pr create --base main --title "Merge Q12345 branch with script answers" --body "This pull request adds the script answers for q1, q2, q3, q4, and q5."
+  139  gh pr merge --merge
+  140  nano q7
+  141  nano q8
+  142  git branch
+  143  git checkout main
+  144  git add q7 q8
+  145  git commit -m "pushing q7 and q8"
+  146  git push -u origin main
+  147  git pull
+  148  git pull --rebase origin main
+  149  git push origin main
+  150  git config --global init.defaultBranch main
+  151  ls
+  152  cd devops/
+  153  mkdir CA1prep
+  154  cd CA
+  155  cd ..
+  156  ls
+  157  ls CA
+  158  cd CA1prep/
+  159  ssh-keygen -t ed25519 -C danielrigoni1@gmail.com
+  160  ls
+  161  ls ../../.ssh/
+  162  pwd ../../.ssh/
+  163  realpath ../../.ssh/
+  164  gh auth login
+  165  mkdir lab1; cd lab1
+  166  git init -b main
+  167  echo q1 > q1
+  168  ls
+  169  echo q2 > q2
+  170  echo q3 > q3
+  171  git add q1
+  172  git commit -m "first commit"
+  173  git oush -u origin main
+  174  git push -u origin main
+  175  git remote add origin git@github.com:danielrigoni1/ca1prep.git
+  176  git push -u origin main
+  177  git add q2
+  178  git commit -m "second commit"
+  179  git push -u origin main
+  180  git add q3
+  181  git commit -m "third commit"
+  182  git push -u origin main
+  183  gh repo create ca1prepcli --private
+  184  cd 
+  185  cd devops/CA1prep/lab1/
+  186  mkdir lab1clobne; cd lab1clone
+  187  mv lab1clobne/ lab1clone
+  188  ls
+  189  cd lab1clone/
+  190  git clone git@github.com:danielrigoni1/ca1prep.git .
+  191  echo q4 > q4
+  192  git add q4 
+  193  git commit -m >"forth commit"
+  194  git commit -m "forth commit"
+  195  git push -u origin main
+  196  cd ..
+  197  ls
+  198  git fetch
+  199  ls 
+  200  mv lab1clone/ ../
+  201  cd
+  202  cd devops/CA1prep/
+  203  ls
+  204  cd lab1
+  205  git fetch
+  206  git pull
+  207  ls
+  208  cd ..
+  209  ls
+  210  ls lab1clone/
+  211  rm lab1clone/'forth commit'
+  212  ls lab1clone/
+  213  git remote add origin git@github.com:danielrigoni1/ca1prepcli.git
+  214  mkdir test
+  215  cd test/
+  216  git init -b main
+  217  git remote add origin git@github.com:danielrigoni1/ca1prepcli.git
+  218  echo q1 > q1
+  219  git push -u origin main
+  220  git add q1 
+  221  git commit
+  222  git commit -m "test"
+  223  git push -u origin main
+  224  ls
+  225  cd devops/CA1prep/lab2
+  226  mkdir devops/CA1prep/lab2
+  227  cd devops/CA1prep/lab2
+  228  git clone git@github.com:danielrigoni1/ca1prep.git .
+  229  ls
+  230  git switch -b feature-a
+  231  git switch -c feature-a
+  232  git branch
+  233  git chekout main
+  234  git checkout main
+  235  git checkout -b feature-a
+  236  git checkout feature-a
+  237  git add .
+  238  git commit -m "coomit from feature-a"
+  239  git branch
+  240  git push -u origin feature-a
+  241  git branch -a
+  242  gh api -X DELETE repos/danielrigoni1/ca1prepcli
+  243  ls
+  244  cd devops/
+  245  ls
+  246  cd ..
+  247  ls
+  248  mkdir devopsCA
+  249  cd devopsCA/
+  250  git clone git@github.com:pearse1104/CA1-CLOUD.git
+  251  ls
+  252  cd CA1-CLOUD/
+  253  ls
+  254  bash user.sh 
+  255  ls
+  256  cat myID.txt 
+  257  git remote add origin git@github.com:danielrigoni1/devopsCA1cloud.git
+  258  git remote /v
+  259  git remote -v
+  260  git init -b main
+  261  git remote -v
+  262  git remote set-url git@github.com:danielrigoni1/devopsCA1cloud.git
+  263  git remote set-url origin git@github.com:danielrigoni1/devopsCA1cloud.git git@github.com:pearse1104/CA1-CLOUD.git
+  264  git remote -v
+  265  git add .
+  266  git commit -m "pushing 2 files"
+  267  git push -u origin main
+  268  CD ..
+  269  cd ..
+  270  mkdir Q2
+  271  cd Q2
+  272  git clone git@github.com/pearse1104/X00228287.git
+  273  git clone git@github.com:pearse1104/X00228287.git
+  274  ls
+  275  cd X00228287/
+  276  ls
+  277  cp ../../CA1-CLOUD/user.sh .
+  278  bash user.sh 
+  279  ls
+  280  git add user.sh myID.txt 
+  281  git commit -m "pushing user.sh and myID"
+  282  git push -u origin main
+  283  git branch -c myCloudBranch
+  284  git switch myCloudBranch
+  285  nano myID.txt 
+  286  add myID.txt 
+  287  git add myID.txt 
+  288  git commit -m "Second Version"
+  289  git push -u myCloudBranch main
+  290  git push -u origin main
+  291  git push myCloudBranch main
+  292  git branch
+  293  git push -u origin myCloudBranch
+  294  git switch main
+  295  git merge myCloudBranch
+  296  cat myID.txt 
+  297  git branch
+  298  history > history.txt
+  299  git add history.txt 
+  300  git commit -m "pushing history"
+  301  git push origin main
+  302  ls
+  303  cd devops
+  304  mkdir week9; cd week9
+  305  nano validate.sh
+  306  bash validate.sh r3rbgfirigbtibg fbriotbig
+  307  nano validate.sh
+  308  bash validate.sh r3rbgfirigbtibg fbriotbig
+  309  nano validate.sh
+  310  bash validate.sh r3rbgfirigbtibg fbriotbig
+  311  bash validate.sh r3rbgfirigbtibg fbri
+  312  bash validate.sh r3rbgfirigbtibg fbrirrrrrrrr
+  313  bash validate.sh r3rbgfirigbtibg fbrirrrrr
+  314  bash validate.sh r3rbgfirigffffffffbtibg fbrirrrrr
+  315  gh repo create lab9 --public
+  316  gh auth login -h github.com
+  317  ls ..
+  318  ls ../danielrigoni1/
+  319  ls ../danielrigoni1/..
+  320  ls ../danielrigoni1/../..
+  321  ls ../danielrigoni1/../../..
+  322  ls ~/.ssh/ 
+  323  cat ~/.ssh/id_ed25519
+  324  cat ~/.ssh/id_ed25519.pub 
+  325  gh auth login -h github.com
+  326  gh repo create lab9 --public
+  327  gh repo create lab9devops --public
+  328  gh label create EPIC
+  329  ls
+  330  cd devops
+  331  ls
+  332  cd week9
+  333  ls
+  334  cd ..
+  335  week99
+  336  mkdir week99
+  337  cd week99
+  338  gh label create EPIC
+  339  gh label create EPIC danielrigoni1/lab9devops
+  340  gh label create EPIC -R danielrigoni1/lab9devops
+  341  gh issue create --title "do lab9" --label "EPIC"
+  342  git clone lab9devops
+  343  git clone git@github.com:danielrigoni1/lab9devops.git
+  344  gh issue create --title "do lab9" --label "EPIC"
+  345  git status
+  346  git remote add origin  git@github.com:danielrigoni1/lab9devops.git
+  347  git remote add origin git@github.com:danielrigoni1/lab9devops.git
+  348  ls
+  349  cd lab9devops/
+  350  ls
+  351  gh issue create --title "do lab9" --label "EPIC"
+  352  gh issue create --title "create validate-data script"
+  353  nano validate.sh
+  354  bash validate.sh dio cane
+  355  nano validate.sh
+  356  bash validate.sh dio cane
+  357  nano validate.sh 
+  358  bash validate.sh dio cane
+  359  nano validate.sh 
+  360  bash validate.sh dio cane
+  361  nano validate.sh 
+  362  bash validate.sh dio cane
+  363  nano validate.sh 
+  364  bash validate.sh dio cane
+  365  nano validate.sh 
+  366  bash validate.sh dio cane
+  367  nano validate.sh 
+  368  bash validate.sh dio cane
+  369  nano validate.sh 
+  370  bash validate.sh dio cane
+  371  nano validate.sh 
+  372  bash validate.sh dio cane
+  373  nano validate.sh 
+  374  bash validate.sh dio cane
+  375  nano validate.sh 
+  376  gh issue create --title "create yaml text script"
+  377  git push -u origin main
+  378  git add .
+  379  git commit -m "first"
+  380  git push -u origin main
+  381  mkdir -p .github/workflows
+  382  ls -l
+  383  ls -la
+  384  ls
+  385  cd devops
+  386  ls
+  387  cd week99ù
+  388  cd week99
+  389  ls
+  390  cd lab9devops/
+  391  ls
+  392  ls -la
+  393  ls .github -la
+  394  nano .github/workflows/.basictests.yml
+  395  ls .github/workflows/
+  396  ls .github/workflows/ -la
+  397  cd devops/week99/lab9devops/
+  398  nano .github/workflows/basictests.yml
+  399  git status
+  400  git add .
+  401  git commit -m yaml
+  402  git push origin main
+  403  ls .github -la
+  404  nano .github/workflows/basictests.yml
+  405  git add .
+  406  git commit -m yaml
+  407  git push origin main
+  408  nano .github/workflows/basictests.yml
+  409  git add .
+  410  git commit -m yaml
+  411  git push origin main
+  412  nano .github/workflows/basictests.yml
+  413  ls
+  414  nano validate.sh 
+  415  nano .github/workflows/basictests.yml
+  416  git add .
+  417  git commit -m yaml
+  418  git push origin main
+  419  git switch -c test
+  420  nano validate.sh 
+  421  git add .
+  422  git commit -m first
+  423  git push origin first
+  424  git push -u origin first
+  425  git push origin main
+  426  git status
+  427  git push origin test
+  428  nano .github/workflows/basictests.yml 
+  429  nano validate.sh 
+  430  git add .
+  431  git commit -m first
+  432  git push origin test
+  433  cd devops/
+  434  mkdir week10
+  435  cd week10
+  436  ls
+  437  tar xvf doc.tar 
+  438  cd docker-dash
+  439  ls
+  440  cd docker-bash/
+  441  ls
+  442  cat dockerfile 
+  443  cat hellow.sh 
+  444  docker build -t bash .
+  445  docker run -t bash
+  446  cd devops/week10/
+  447  cd docker-bash/
+  448  ls
+  449  cat dockerfile 
+  450  history
+  451  cd ..
+  452  mkdir myfolder
+  453  cd myfolder/
+  454  ls ../docker-bash/
+  455  cd ..
+  456  rm -r myfolder/
+  457  ls
+  458  cd docker-your-bash/
+  459  ls
+  460  cat urhellow.sh 
+  461  cp ../docker-bash/dockerfile .
+  462  ls
+  463  nano dockerfile 
+  464  docker build -t bash
+  465  docker build -t bash .
+  466  docker build -t urbash .
+  467  docker run -t urbash
+  468  docker images
+  469  cd ../docker-py2test/
+  470  cd
+  471  cd devops/week10/docker-py2test/
+  472  ls
+  473  cat dockerfile 
+  474  docker build -t pythonv2
+  475  cd devops/week10/docker-py3test/
+  476  docker build -t pythonv2 .
+  477  history
+  478  docker build -t pythonv2 .
+  479  docker run -t pythonv2 .
+  480  cd devops/week10/docker-py2test/
+  481  docker run -t pythonv2 .
+  482  cd devops/week10/docker-py3test/
+  483  ls
+  484  cp ../docker-py2test/dockerfile .
+  485  nano dockerfile 
+  486  ls
+  487  nano dockerfile 
+  488  docker build -t pythonv2 .
+  489  docker build -t py3test
+  490  docker run -it debian bash
+  491  docker run -it fedora bash
+  492  docker build -t py3test .
+  493  docker build -t py2test .
+  494  cd devops
+  495  mkdir week11
+  496  cd week11
+  497  git remote add origin https://github.com/danielrigoni1/lab11.git
+  498  git clone git@github.com/danielrigoni1/lab11.git .
+  499  git clone git@github.com:danielrigoni1/lab11.git .
+  500  git status
+  501  mkdir devopsCA2
+  502  ca devops
+  503  cd devopsCA2/
+  504  mkdir q1; cd q1
+  505  git clone git@github.com:pearse1104/DevOpsCA2q1
+  506  cd DevOpsCA2q1/
+  507  git status
+  508  ls
+  509  cd ..
+  510  mkdir solution
+  511  git clone git@github.com:danielrigoni1/DevOpsCA2q1.git .
+  512  git clone git@github.com:danielrigoni1/DevOpsCA2q1.git
+  513  ls
+  514  cd solution/
+  515  git clone git@github.com:danielrigoni1/DevOpsCA2q1.git .
+  516  cp ../DevOpsCA2q1/cicd.yml .
+  517  cp ../DevOpsCA2q1/index.html .
+  518  ls
+  519  ls -la
+  520  ls .git
+  521  mkdir .github
+  522  ls
+  523  mkdir .github/workflows
+  524  mv cicd.yml .github/workflows/
+  525  ls
+  526* nano 
+  527  nano .github/workflows/cicd.yml 
+  528  git status
+  529  nano .github/workflows/cicd.yml 
+  530  git add .
+  531  git commit -m "first"
+  532  git push origin main
+  533  whoami > me.txt
+  534  history > history.txt
+  535  git add .
+  536  git commit -m "upload q1"
+  537  git push origin main
+  538  ls ../..
+  539  cd ../..
+  540  mkdir q2
+  541  cd q2
+  542  git clone git@github.com:pearse1104/DevOpsCA2q2.git
+  543  cd DevOpsCA2q2/
+  544  ls
+  545  nano bash-ci.yml 
+  546  mkdir .github
+  547  cd ..
+  548  mkdir solution
+  549  cd solution/
+  550  mv ../DevOpsCA2q2/bash-ci.yml .
+  551  mv ../DevOpsCA2q2/.github/ .
+  552  mv ../DevOpsCA2q2/hello.sh .
+  553  mv ../DevOpsCA2q2/index.html .
+  554  ls
+  555  mkdir .github/workflows
+  556  mv bash-ci.yml .github/workflows/
+  557  ls
+  558  git clone git@github.com:danielrigoni1/DevOpsCA2q2.git .
+  559  ls
+  560  git clone git@github.com:danielrigoni1/DevOpsCA2q2.git
+  561  git status
+  562  ls
+  563  git mv hello.sh DevOpsCA2q2/
+  564  mv hello.sh DevOpsCA2q2/
+  565  mv index.html DevOpsCA2q2/
+  566  mv .github/ DevOpsCA2q2/
+  567  ls
+  568  cd DevOpsCA2q2/
+  569  ls
+  570  git status
+  571  ls .github/
+  572  git add .
+  573  git commit -m "first"
+  574  git push origin main
+  575  nano hello.sh 
+  576  git add .
+  577  git commit -m "fixed sh"
+  578  git push origin main
+  579  nano hello.sh 
+  580  git add .
+  581  git commit -m "fixed sh.v2"
+  582  git push origin main
+  583  nano .github/workflows/bash-ci.yml 
+  584  git switch -c bash-ci
+  585  nano hello.sh 
+  586  git add .
+  587  git commit -m "commit from bash-ci branch"
+  588  git push origin bash-ci
+  589  git switch main
+  590  git merge bash-ci
+  591  git pull origin main
+  592  git merge bash-ci
+  593  git push origin main
+  594  whoami > me.txt
+  595  history > history.txt
