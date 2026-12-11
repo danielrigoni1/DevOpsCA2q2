@@ -1,7 +1,7 @@
 name: bash script CICD
 on:
   push:
-    branches: [ main ]
+    branches: [ bash-ci ]
     paths:
       - '**.sh'
 
